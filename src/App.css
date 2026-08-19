@@ -27,11 +27,15 @@
   color: #542b20;
 }
 
-.counter-container,
-.text-field-container,
-.todo-list-container {
-  margin: 20px 0;
-  border: 5px solid #ccc;
-  padding: 10px;
-  border-radius: 5px;
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
